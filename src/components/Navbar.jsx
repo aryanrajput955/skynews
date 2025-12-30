@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import logo from '../assets/logo.png';
 import { Link } from 'react-router-dom';
 import { Menu, X, Search } from 'lucide-react';
 
@@ -21,7 +22,7 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <Link to="/">
-              <img src="/src/assets/logo.png" alt="SkyNews" className="h-16  w-auto" />
+              <img src={logo} alt="SkyNews" className="h-16  w-auto" />
             </Link>
           </div>
 

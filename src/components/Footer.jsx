@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Footer = () => {
   return (
@@ -10,7 +11,7 @@ const Footer = () => {
           {/* About Section */}
           <div className="col-span-1 md:col-span-1">
             <Link to="/">
-                <img src="/src/assets/logo.png" alt="SkyNews" className="h-20 w-auto mb-4" />
+                <img src={logo} alt="SkyNews" className="h-20 w-auto mb-4" />
             </Link>
             <p className="mt-4 text-gray-300 text-sm leading-relaxed">
               Global perspectives on Travel, Fashion, Health, Tech, and Entertainment. 
